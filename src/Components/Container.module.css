@@ -1,0 +1,11 @@
+
+.container{
+    width: 70%;
+    min-width: 500px;
+    margin: auto;
+    margin-top: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
